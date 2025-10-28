@@ -1,0 +1,35 @@
+{
+  "name": "task-app-sequelize-cli",
+  "version": "1.0.0",
+  "main": "dist/server.js",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "db:migrate": "node -r ts-node/register ./node_modules/sequelize-cli/lib/sequelize db:migrate",
+    "seed": "node -r ts-node/register ./node_modules/sequelize-cli/lib/sequelize db:seed:all"
+  },
+  "dependencies": {
+    "axios": "^1.13.0",
+    "bcrypt": "^5.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "mysql2": "^3.3.0",
+    "sequelize": "^6.35.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.17",
+    "@types/jsonwebtoken": "^9.0.2",
+    "@types/node": "^20.5.1",
+    "sequelize-cli": "^6.6.2",
+    "ts-node": "^10.9.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.0"
+  }
+}
